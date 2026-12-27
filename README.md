@@ -3,11 +3,7 @@
 A tiny Python port scanner - one of the first things I wrote while
 teaching myself networking and cybersecurity.
 
-> **Note:** this is a standalone script update, not the app update.
-> The packaged QuantumCat SOC Toolkit update ships only when all
-> three of its tools have something new to add - until then, the
-> app on Gumroad is still the previous version, and this script is
-> the preview of what's coming.
+> **Note:** this standalone script is also part of the current QuantumCat SOC Toolkit v1.4, built and available for $25 one-time, source included.
 
 ## What it does
 
@@ -33,12 +29,9 @@ python3 Port_scanner 127.0.0.1 --full    # all ports 1-65535, threaded, progress
 **Only scan machines you own or have explicit permission to test.**
 Start with `127.0.0.1` - your own machine is the intended target.
 
-## v1.2 - October 2026
+## October 2026 script update (current toolkit: v1.4)
 
-This script is updated ahead of the QuantumCat SOC Toolkit's v1.2
-app update. The app update itself is not live yet - it ships only
-when all three tools have something new to add. What changed in
-this script this round:
+This script is part of the current QuantumCat SOC Toolkit v1.4, which is built and includes the full-port scan described above. What changed in this script in the October 2026 round:
 
 - **Scan profiles.** Quick 25 / standard 100 / deep 1000 instead of
   one fixed list of 25, with service names for everything scanned.
@@ -74,34 +67,8 @@ of the story. This version keeps the same simple idea and fixes that:
   unresolvable hostnames, and CIDR ranges get a plain-English
   explanation of what to enter instead.
 
-## This grew up → the QuantumCat SOC Toolkit
+## QuantumCat SOC Toolkit
 
-This script is one of three I wrote in May 2026 while teaching myself
-cybersecurity. I eventually rebuilt all three properly and combined
-them into a single desktop app - the **QuantumCat SOC Toolkit** - for
-people who want the answers without the terminal time.
+This script is one of three free originals. The current QuantumCat SOC Toolkit v1.4 is built and puts all three tools in one local app, including a full-port scan of all 65535 ports in the scanner. It is $25 one-time, source included, with no account, subscription, or telemetry: https://quantumcatsoc.gumroad.com/l/quantumcat-soc-toolkit
 
-What the app version of the scanner adds:
-
-- A GUI tab where results stream into a table live as the scan runs
-- The other two tools built in: a live connection monitor with
-  LOCAL/EXTERNAL tagging and top talkers, and a one-click snapshot
-  triage report
-- An **AI Analyst** tab that reads the findings and explains them in
-  plain English - VERDICT → what looks normal → what deserves a
-  second look → suggested next steps - running 100% locally via
-  Ollama, with a built-in rule engine if you don't have Ollama
-- Real installers: a Windows `.msi` that gives you a desktop shortcut
-  and a Start Menu entry, plus a Linux `.deb` and a portable
-  `.tar.gz`. Click the cat, the app opens - no terminal
-
-It's $25, one-time. And it's honest about what it is: a
-beginner-friendly scanning and triage tool, not an nmap or Wireshark
-replacement. 100% local, no accounts, no telemetry. The full Python
-source is included in the download.
-
-→ https://quantumcatsoc.gumroad.com/l/quantumcat-soc-toolkit
-
-The other two originals:
-[Network-Monitor](https://github.com/Quantumcat-py/Network-Monitor) ·
-[Snapshot-Report](https://github.com/Quantumcat-py/Snapshot-Report)
+The other originals: [Network-Monitor](https://github.com/Quantumcat-py/Network-Monitor) and [Snapshot-Report](https://github.com/Quantumcat-py/Snapshot-Report).
